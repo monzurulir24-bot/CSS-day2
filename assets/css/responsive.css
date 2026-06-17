@@ -1,0 +1,44 @@
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+  }
+
+  #nav {
+    padding: 20px;
+  }
+
+  #nav .menu,
+  #nav .sign_up {
+    display: none;
+  }
+
+  #nav .mobile_menu {
+    display: block;
+  }
+
+  #hero {
+    padding: 30px;
+  }
+
+  #hero .content,
+  #hero .img {
+    width: 100%;
+  }
+
+  #hero .content h2 {
+    font-size: 37px;
+  }
+
+  #hero .content p {
+    font-size: 14px;
+  }
+
+  #hero .img {
+    margin-top: 30px;
+    text-align: center;
+  }
+
+  #hero .img img {
+    width: 80%;
+  }
+}
